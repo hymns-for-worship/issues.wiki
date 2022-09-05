@@ -1,6 +1,6 @@
 ## Missing purchase
 
-> "I already purchased the music, but it says I need to purchase again."
+> I already purchased the music, but it says I need to purchase again?
 
 - Make sure you are signed in with the same account you used to purchase the music.
 - Click on the "Restore Purchases" button in the app.
